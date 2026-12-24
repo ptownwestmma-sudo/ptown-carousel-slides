@@ -1,0 +1,28 @@
+{
+  "paused": false,
+  "instagram_username": "ptown.west.mma",
+  "instagram_page_id": "17841410686383527",
+  "approval_needed_for_first": 6,
+  "posts": [
+    {
+      "id": "01-blue-belt-day",
+      "type": "throwback",
+      "slides": [
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-1.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-2.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-3.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-4.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-5.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-6.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-7.jpg"
+      ],
+      "caption_file": "posts/01-blue-belt-day/caption.txt",
+      "slides_approved": true,
+      "cleared_to_post": false,
+      "status": "queued",
+      "post_on": null,
+      "posted_at": null,
+      "permalink": null
+    }
+  ]
+}
