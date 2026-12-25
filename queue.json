@@ -8,21 +8,23 @@
       "id": "01-blue-belt-day",
       "type": "throwback",
       "slides": [
-        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-1.jpg",
-        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-2.jpg",
-        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-3.jpg",
-        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-4.jpg",
-        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-5.jpg",
-        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-6.jpg",
-        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/main/posts/01-blue-belt-day/slide-7.jpg"
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/71857d75a7e72b6e4d69eb293c12a211533eec1f/posts/01-blue-belt-day/slide-1.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/71857d75a7e72b6e4d69eb293c12a211533eec1f/posts/01-blue-belt-day/slide-2.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/71857d75a7e72b6e4d69eb293c12a211533eec1f/posts/01-blue-belt-day/slide-3.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/71857d75a7e72b6e4d69eb293c12a211533eec1f/posts/01-blue-belt-day/slide-4.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/71857d75a7e72b6e4d69eb293c12a211533eec1f/posts/01-blue-belt-day/slide-5.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/71857d75a7e72b6e4d69eb293c12a211533eec1f/posts/01-blue-belt-day/slide-6.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/71857d75a7e72b6e4d69eb293c12a211533eec1f/posts/01-blue-belt-day/slide-7.jpg"
       ],
       "caption_file": "posts/01-blue-belt-day/caption.txt",
       "slides_approved": true,
-      "cleared_to_post": false,
+      "cleared_to_post": true,
       "status": "queued",
-      "post_on": null,
+      "post_on": "2026-12-25",
       "posted_at": null,
-      "permalink": null
+      "permalink": null,
+      "needs_gaurav_ok": true
     }
-  ]
+  ],
+  "test_mode": true
 }
