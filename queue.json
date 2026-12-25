@@ -26,5 +26,5 @@
       "needs_gaurav_ok": true
     }
   ],
-  "test_mode": true
+  "test_mode": false
 }
