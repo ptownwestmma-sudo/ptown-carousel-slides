@@ -1,0 +1,1 @@
+2026-12-25 05:33 IST | TEST MODE, nothing published | would post 01-blue-belt-day | not paused: ok | approval: ok (slides_approved, cleared_to_post) | 7 slides HTTP 200 image/jpeg 1080x1350: ok | caption 455 chars: ok | account ptown.west.mma: ok | duplicate check (last 25 posts): none | posted today: none
