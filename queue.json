@@ -5,6 +5,28 @@
   "approval_needed_for_first": 6,
   "posts": [
     {
+      "id": "01-is-mma-for-you",
+      "type": "Is MMA training for you?",
+      "slides": [
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/34966ea0a970450e3fb7bcd5acd3de1ae021bea8/posts/01-is-mma-for-you/slide-1.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/34966ea0a970450e3fb7bcd5acd3de1ae021bea8/posts/01-is-mma-for-you/slide-2.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/34966ea0a970450e3fb7bcd5acd3de1ae021bea8/posts/01-is-mma-for-you/slide-3.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/34966ea0a970450e3fb7bcd5acd3de1ae021bea8/posts/01-is-mma-for-you/slide-4.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/34966ea0a970450e3fb7bcd5acd3de1ae021bea8/posts/01-is-mma-for-you/slide-5.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/34966ea0a970450e3fb7bcd5acd3de1ae021bea8/posts/01-is-mma-for-you/slide-6.jpg",
+        "https://raw.githubusercontent.com/ptownwestmma-sudo/ptown-carousel-slides/34966ea0a970450e3fb7bcd5acd3de1ae021bea8/posts/01-is-mma-for-you/slide-7.jpg"
+      ],
+      "caption_file": "posts/01-is-mma-for-you/caption.txt",
+      "slides_approved": true,
+      "cleared_to_post": true,
+      "status": "queued",
+      "post_on": "2026-12-28",
+      "posted_at": null,
+      "permalink": null,
+      "needs_gaurav_ok": true,
+      "calendar_no": 1
+    },
+    {
       "id": "02-blue-belt-day",
       "type": "Blue belt day at Ptown",
       "slides": [
